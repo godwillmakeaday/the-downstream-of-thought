@@ -1,6 +1,8 @@
 # The Downstream of Thought
 
-A premium editorial website exploring how philosophy descends into language, frameworks, institutions, and civilization, and how those institutions return upstream as common sense and new thought.
+A premium probabilistic mapping tool for examining how thoughts, visions, relationships, careers, family directions, and institutional dreams could develop under current conditions.
+
+The application does not claim to predict the future. It generates transparent, rule-based scenario estimates and identifies probability changers, execution gaps, risks, and practical next moves.
 
 ## Pages
 
@@ -10,6 +12,8 @@ A premium editorial website exploring how philosophy descends into language, fra
 - The Crossing
 - The Watershed
 - The Upstream Chamber
+- Interactive Mapping Desk
+- Generated Probabilistic Report
 
 ## Tech Stack
 

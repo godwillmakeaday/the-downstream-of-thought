@@ -3,11 +3,10 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { BrandMark } from "./BrandMark";
 
 const navigation = [
+  ["Method", "/model"],
   ["Essay", "/essay"],
-  ["Model", "/model"],
   ["Crossing", "/crossing"],
   ["Watershed", "/watershed"],
-  ["Chamber", "/upstream-chamber"],
 ];
 
 export function Navbar() {
@@ -22,7 +21,7 @@ export function Navbar() {
   return (
     <header className="relative z-50 border-b border-ink/20 bg-paper">
       <div className="mx-auto flex h-[76px] max-w-[1500px] items-center justify-between px-5 md:px-10">
-        <Link to="/" className="group flex items-center gap-3">
+        <Link to="/" className="brand-link group flex min-w-0 items-center gap-3">
           <BrandMark small />
           <span className="font-display text-xl font-semibold tracking-tight md:text-2xl">
             The Downstream <i className="font-normal">of</i> Thought
@@ -35,7 +34,7 @@ export function Navbar() {
               {label}
             </NavLink>
           ))}
-          <Link to="/essay" className="button-solid ml-2">Read Vol. I</Link>
+          <Link to="/#mapper" className="button-solid ml-2">Start mapping</Link>
         </nav>
 
         <button

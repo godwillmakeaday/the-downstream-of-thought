@@ -7,13 +7,13 @@ export function Footer() {
         <div>
           <BrandMark light />
           <p className="mt-7 max-w-xl font-display text-3xl leading-tight md:text-5xl">
-            A record of ideas becoming consequential.
+            Map possible futures. Name what changes the odds.
           </p>
         </div>
         <div className="flex flex-col justify-end gap-5 font-sans text-[10px] uppercase tracking-[.22em] text-paper/55">
-          <p>Independent intellectual archive</p>
-          <p>Established in the present tense</p>
-          <p className="mt-4 text-gold">Thought descends. The world answers.</p>
+          <p>Probabilistic scenario mapping</p>
+          <p>Decision intelligence / gap diagnosis</p>
+          <p className="mt-4 text-gold">Conditional futures, not certainty claims.</p>
         </div>
       </div>
       <div className="border-t border-paper/10 px-5 py-5 text-center font-sans text-[9px] uppercase tracking-[.2em] text-paper/55">

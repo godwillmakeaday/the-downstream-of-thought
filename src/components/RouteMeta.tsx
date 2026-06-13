@@ -2,11 +2,11 @@ import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
 
 const defaultDescription =
-  "The Downstream of Thought examines how philosophy descends into civilization, and how civilization rises back into thought.";
+  "A probabilistic mapping tool for thoughts, visions, relationships, family directions, careers, and institutional futures.";
 
 const routeMetadata: Record<string, { title: string; description: string }> = {
   "/": {
-    title: "The Downstream of Thought",
+    title: "The Downstream of Thought | Probabilistic Mapping",
     description: defaultDescription,
   },
   "/essay": {
@@ -14,8 +14,8 @@ const routeMetadata: Record<string, { title: string; description: string }> = {
     description: "The opening argument on how ideas acquire consequence through language, institutions, and civilization.",
   },
   "/model": {
-    title: "The Model | The Downstream of Thought",
-    description: "A nine-stage model tracing the descent of thought and its return as inherited assumption.",
+    title: "The Mapping Method | The Downstream of Thought",
+    description: "A structured method for tracing conditions, possible futures, execution gaps, and probability changers.",
   },
   "/crossing": {
     title: "The Crossing | The Downstream of Thought",
